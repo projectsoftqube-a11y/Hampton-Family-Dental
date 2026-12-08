@@ -11906,6 +11906,632 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "tooth-replacement-options",
+    title:
+      "Missing Teeth in Southampton? A Decision Guide to Every Replacement Option",
+    metaTitle: "Missing Teeth? A Guide to Every Replacement Option",
+    metaDescription:
+      "Implant, bridge, partial or full denture, implant-supported denture or implant bridge: which fits depends on how many teeth are missing. A Southampton PA guide.",
+    excerpt:
+      "Six ways to replace missing teeth, sorted by your situation: one tooth, a few in a row, several scattered, or a whole arch. What each costs, how long it lasts and what it asks of you.",
+    category: "Restorative Dentistry",
+    publishedAt: "2026-12-25T00:00:00-05:00",
+    readTime: "13 min read",
+    reviewedBy: "Dr. Keyur Dudhat, DMD",
+    lastReviewedLabel: "Last reviewed December 2026",
+    hero: {
+      src: "/images/blog/tooth-replacement-options.webp",
+      alt: "Dental implant, bridge and denture models side by side — tooth replacement options guide from Hampton Family Dental in Southampton PA",
+      width: 1536,
+      height: 1024,
+    },
+    answerBox: {
+      text: "There are six main ways to replace missing teeth: a single dental implant, a traditional bridge, a partial denture, a full denture, an implant-supported denture and an implant-retained bridge. The right one depends on how many teeth are missing, where they are, how much bone you have and your budget. At Hampton Family Dental in Southampton, PA, Dr. Keyur Dudhat and Dr. Jeffrey Brenner map your options at one exam.",
+      links: [
+        { text: "Dr. Keyur Dudhat", href: "/about/dr-keyur-dudhat" },
+        { text: "Dr. Jeffrey Brenner", href: "/about/dr-jeffrey-brenner" },
+      ],
+    },
+    keyTakeaways: [
+      {
+        text: "There's no single best option. One missing front tooth is a different problem from several missing back teeth, and each situation has its own best fit.",
+      },
+      {
+        text: "A single implant ($3,000–$6,000) replaces one tooth without touching its neighbors. A bridge ($1,500–$6,000) is fixed and quick but means crowning the teeth on each side. A full denture ($1,000–$3,000 per arch) is the lowest-cost way to replace a whole arch.",
+      },
+      {
+        text: "Implant-supported dentures (snap-on, about $5,000–$12,000 per arch) stop the slipping and adhesive of regular dentures. An implant-retained bridge replaces three teeth in a row with just two implants ($6,000–$12,000).",
+      },
+      {
+        text: "A gap left empty lets neighboring teeth drift, lets the opposite tooth grow into the space, and lets the jawbone shrink. These changes get harder and costlier to fix over time.",
+      },
+      {
+        text: "Hampton Family Dental in Southampton, PA sees patients from Warminster, Richboro, Newtown, Holland, Feasterville and Huntingdon Valley. Every plan starts with an exam that maps your options.",
+      },
+    ],
+    sections: [
+      {
+        type: "heading",
+        level: 2,
+        text: "Your Options at a Glance",
+      },
+      {
+        type: "paragraph",
+        text: "Here's the whole picture before we go option by option. Treat this table as a map, not a quote: the guides linked further down have the detailed cost breakdowns.",
+      },
+      {
+        type: "table",
+        columns: [
+          "Option",
+          "Best for",
+          "Cost before insurance",
+          "Typical lifespan",
+          "Fixed or removable?",
+        ],
+        rows: [
+          [
+            "Single dental implant",
+            "One missing tooth, healthy bone",
+            "$3,000–$6,000",
+            "20+ years (crown 10–20)",
+            "Fixed",
+          ],
+          [
+            "Traditional bridge",
+            "One or two missing teeth when the neighbors need crowns anyway",
+            "$1,500–$6,000",
+            "7–15 years",
+            "Fixed",
+          ],
+          [
+            "Partial denture",
+            "Several missing teeth in different places",
+            "$1,500–$3,600",
+            "5–8 years",
+            "Removable",
+          ],
+          [
+            "Full denture",
+            "Most or all teeth missing, lowest cost",
+            "$1,000–$3,000 per arch",
+            "5–8 years",
+            "Removable",
+          ],
+          [
+            "Implant-supported denture",
+            "A full arch, with a stable fit",
+            "$5,000–$12,000 per arch (snap-on)",
+            "15–20+ years",
+            "Snaps in; removable for cleaning",
+          ],
+          [
+            "Implant-retained bridge",
+            "Two to four missing teeth in a row",
+            "$6,000–$12,000 for three teeth",
+            "15–20+ years",
+            "Fixed",
+          ],
+        ],
+        caption: "Typical 2026 fee ranges. Your cost depends on your exam.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/tooth-replacement-cost-ranges.webp",
+        alt: "Bar chart of tooth replacement costs before insurance: single dental implant $3,000–$6,000, traditional bridge $1,500–$6,000, implant-retained bridge for three teeth $6,000–$12,000, partial denture $1,500–$3,600, snap-on implant-supported denture $5,000–$12,000 per arch, full denture $1,000–$3,000 per arch",
+        caption: "Every tooth replacement option: cost at a glance",
+        width: 1680,
+        height: 950,
+      },
+      {
+        type: "image",
+        src: "/images/blog/tooth-replacement-decision-flowchart.webp",
+        alt: "Decision flowchart for tooth replacement options at Hampton Family Dental: one missing tooth leads to a single implant or a bridge, two to four adjacent teeth to an implant-retained bridge or bone grafting and a traditional bridge, several scattered teeth to a partial denture or multiple implants, and most or all teeth to an implant-supported denture, All-on-4 or a full denture",
+        caption: "Which tooth replacement fits you?",
+        width: 1999,
+        height: 1116,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Are the Options for One Missing Tooth?",
+      },
+      {
+        type: "paragraph",
+        text: "If you've lost a single tooth to decay, an injury or an extraction, two options have the strongest track record: a dental implant or a traditional bridge. Both are fixed, both look and feel like a natural tooth, and both have decades of evidence behind them.",
+      },
+      { type: "heading", level: 3, text: "Single Dental Implant" },
+      {
+        type: "paragraph",
+        text: "A dental implant is a titanium post placed in the jawbone where the tooth's root used to be. Over three to six months the bone fuses to it, and then a custom crown is attached on top. ADA MouthHealthy describes implants as designed to look, feel and work like a natural tooth.",
+        links: [
+          {
+            text: "dental implant",
+            href: "/restorative-dentistry/dental-implants",
+          },
+          {
+            text: "ADA MouthHealthy",
+            href: "https://www.mouthhealthy.org/all-topics-a-z/implants",
+            external: true,
+          },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Why it works for one tooth: the implant stands on its own. The teeth on either side aren't drilled, crowned or weakened. That independence is its main advantage over a bridge.",
+      },
+      {
+        type: "paragraph",
+        text: "Trade-offs: it needs minor surgery, and healing takes three to six months before the final crown goes on. You need enough bone; if the bone has shrunk, a graft may come first, which adds cost and time. It also costs more up front than a bridge.",
+      },
+      { type: "heading", level: 3, text: "Traditional Bridge" },
+      {
+        type: "paragraph",
+        text: "A dental bridge spans the gap using the teeth on either side as anchors. Those teeth are crowned, and a false tooth is attached between them. As ADA MouthHealthy explains, a bridge is cemented in place and isn't removable.",
+        links: [
+          {
+            text: "dental bridge",
+            href: "/restorative-dentistry/dental-bridges",
+          },
+          {
+            text: "ADA MouthHealthy",
+            href: "https://www.mouthhealthy.org/all-topics-a-z/bridges",
+            external: true,
+          },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Why it works: no surgery and no waiting for bone to heal. A bridge is usually ready in two to three weeks over two appointments. If the neighboring teeth already have large fillings or crowns, crowning them for the bridge can actually protect them.",
+      },
+      {
+        type: "paragraph",
+        text: "Trade-offs: the anchor teeth have to be shaped for crowns even if they're healthy, and that's permanent. The bone under the gap still shrinks over time because nothing replaces the root. A bridge usually lasts 7 to 15 years before it needs replacing.",
+      },
+      { type: "heading", level: 3, text: "Which One Fits?" },
+      {
+        type: "paragraph",
+        text: "In short, an implant is usually the stronger long-term choice, and a bridge is usually faster and cheaper up front. Our implant vs bridge cost comparison walks through the 10-year and 20-year costs side by side.",
+        links: [
+          {
+            text: "implant vs bridge cost comparison",
+            href: "/blog/dental-implant-vs-bridge-cost",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What If Two to Four Teeth in a Row Are Missing?",
+      },
+      {
+        type: "paragraph",
+        text: "When two to four neighboring teeth are missing, the math changes. An implant for every tooth would work, but it multiplies the cost. This is where combined options make sense.",
+      },
+      { type: "heading", level: 3, text: "Implant-Retained Bridge" },
+      {
+        type: "paragraph",
+        text: "An implant-retained bridge puts an implant at each end of the gap and attaches a bridge between them, so two implants can carry three or four replacement teeth. That's why it costs less per tooth than single implants. See how two implants replace three teeth for the full explanation.",
+        links: [
+          {
+            text: "how two implants replace three teeth",
+            href: "/blog/implant-retained-bridge",
+          },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Advantages: fixed teeth that don't touch any healthy neighbors, implants that help preserve bone at both ends of the gap, and no adhesive, clasps or taking it out.",
+      },
+      {
+        type: "paragraph",
+        text: "Trade-offs: surgery at two sites, three to six months of healing, and enough bone at both ends of the gap. If there isn't enough bone, grafting may be needed first.",
+      },
+      { type: "heading", level: 3, text: "Traditional Bridge (Longer Span)" },
+      {
+        type: "paragraph",
+        text: "A traditional bridge can also span a gap of two or more teeth, anchored to natural teeth at each end. For longer gaps your dentist may add extra anchor teeth. There's no surgery, and it's usually ready in two to three weeks.",
+      },
+      {
+        type: "paragraph",
+        text: "Trade-offs: more anchor teeth have to be crowned, and the longer the span, the more load those anchors carry, so a long bridge may not last as long as one over a single gap.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What If Several Teeth Are Missing in Different Places?",
+      },
+      {
+        type: "paragraph",
+        text: "When the gaps are scattered around the arch rather than side by side, a bridge can't span them. Two options fit.",
+      },
+      { type: "heading", level: 3, text: "Partial Denture" },
+      {
+        type: "paragraph",
+        text: "A removable partial denture is a plate with replacement teeth that clips onto your remaining natural teeth. ADA MouthHealthy notes that partials are meant to come out for cleaning and overnight.",
+        links: [
+          {
+            text: "ADA MouthHealthy",
+            href: "https://www.mouthhealthy.org/all-topics-a-z/dentures",
+            external: true,
+          },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Why it works: one appliance replaces several scattered teeth with no surgery, typically for $1,500 to $3,600 depending on how many teeth it replaces and the materials.",
+      },
+      {
+        type: "paragraph",
+        text: "Trade-offs: because it's removable, it can shift, click or feel bulky while you get used to it. Metal clasps may show on some teeth. The bone under the gaps still shrinks, and a partial usually lasts 5 to 8 years before it needs relining or replacing.",
+      },
+      { type: "heading", level: 3, text: "Multiple Individual Implants" },
+      {
+        type: "paragraph",
+        text: "If your budget and bone allow, an implant can replace each missing tooth on its own. Each one stands alone, helps preserve the bone at its site and doesn't affect other teeth.",
+      },
+      {
+        type: "paragraph",
+        text: "Trade-offs: the cost multiplies with each implant ($3,000–$6,000 each), and several surgical sites mean a longer treatment overall. It gives the most natural result for those who can do it.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What If Most or All of Your Teeth Are Missing?",
+      },
+      {
+        type: "paragraph",
+        text: "When most or all of the teeth in an arch are missing or failing, the question becomes how to replace the whole arch. There are three paths, and each one is a legitimate choice.",
+      },
+      { type: "heading", level: 3, text: "Full Denture" },
+      {
+        type: "paragraph",
+        text: "A conventional full denture is a removable plate with a full set of teeth. It rests on the gums and stays in with suction, sometimes helped by adhesive.",
+        links: [
+          { text: "full denture", href: "/restorative-dentistry/dentures" },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Why it's a good choice: it replaces every tooth in the arch for $1,000 to $3,000, with no surgery, and takes about three to six weeks to make. For many people, a well-fitting denture brings back eating, speaking and a full smile.",
+      },
+      {
+        type: "paragraph",
+        text: "Trade-offs: it takes time to get used to. Lower dentures are harder to keep steady than upper ones because the tongue breaks the suction. The jawbone keeps shrinking without roots, so dentures need relining and eventually replacing, usually every 5 to 8 years. Some people find adhesive a nuisance.",
+      },
+      {
+        type: "paragraph",
+        text: "Worth saying plainly: dentures are not outdated. If you can't have surgery, would rather avoid it, or need the most affordable path, a well-made denture is a real choice, not a consolation prize.",
+      },
+      { type: "heading", level: 3, text: "Implant-Supported Denture" },
+      {
+        type: "paragraph",
+        text: "An implant-supported denture (also called an overdenture) snaps onto two to four implants in the jawbone. You still take it out to clean it, but the implants hold it firmly in place: no adhesive and no slipping. See what implant-supported dentures cost for the full breakdown, and dentures vs implant-supported dentures for a side-by-side comparison.",
+        links: [
+          {
+            text: "what implant-supported dentures cost",
+            href: "/blog/implant-supported-dentures-cost",
+          },
+          {
+            text: "dentures vs implant-supported dentures",
+            href: "/blog/dentures-vs-implant-supported-dentures",
+          },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Advantages: stability when you eat and talk, and implants that slow bone loss. Trade-offs: implant surgery, three to six months of healing before the final denture is attached, and a cost of about $5,000 to $12,000 per arch for a snap-on design.",
+      },
+      { type: "heading", level: 3, text: "Fixed Full-Arch Bridge (All-on-4)" },
+      {
+        type: "paragraph",
+        text: "A fixed full-arch bridge, often called All-on-4, uses four to six implants to hold a permanent set of teeth that you don't take out. You brush them like natural teeth, and they stay in place day and night.",
+      },
+      {
+        type: "paragraph",
+        text: "Advantages: truly fixed teeth, the strongest bite of any full-arch option, and the most bone preservation. Trade-offs: the highest cost, typically $15,000 to $30,000 per arch; surgery; and enough bone or a graft. Your dentist also removes the bridge from time to time for a deep cleaning.",
+      },
+      {
+        type: "cta",
+        heading: "Not sure which group you're in?",
+        text: "Book a tooth replacement consultation. We'll examine the gap, check your bone and walk you through the two or three options that fit, with a written estimate for each.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Else Affects the Decision?",
+      },
+      {
+        type: "paragraph",
+        text: "How many teeth are missing is the starting point, but four other things shape the answer.",
+      },
+      { type: "heading", level: 3, text: "Bone" },
+      {
+        type: "paragraph",
+        text: "Implants need bone to fuse with. The jaw naturally shrinks after a tooth is lost, so a bone graft may be needed before an implant can go in. That adds about $300 to $3,000 and several months. Your dentist checks your bone with X-rays or a 3D scan at the first visit. If there isn't enough bone and you'd rather skip grafting, a bridge or denture doesn't need it.",
+      },
+      { type: "heading", level: 3, text: "Where the Teeth Are" },
+      {
+        type: "paragraph",
+        text: "Front teeth carry the higher cosmetic stakes. A missing front tooth shows when you smile, talk and eat, so the replacement has to match your other teeth in shade and shape. Implants and bridges both do this well; a partial denture with a metal clasp near the front may show.",
+      },
+      {
+        type: "paragraph",
+        text: "Back teeth carry the higher chewing load, so the replacement has to be strong. Implants and fixed bridges handle this well; removable partials work but can shift under heavy chewing.",
+      },
+      { type: "heading", level: 3, text: "Budget and Payment" },
+      {
+        type: "paragraph",
+        text: "We'll verify your benefits before treatment so you know your out-of-pocket cost. Many plans cover part of a bridge or denture, often around 50% after the deductible. Implant coverage varies: some plans pay part, others exclude implants.",
+        links: [
+          {
+            text: "We'll verify your benefits",
+            href: "/patient-information/insurance-and-payment",
+          },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "If you don't have insurance, our membership plan is $312 a year for adults and includes 15% off most procedures and 10% off implants. We also offer financing options, including CareCredit, for larger treatment.",
+        links: [
+          { text: "membership plan", href: "/specials" },
+          {
+            text: "financing options",
+            href: "/patient-information/financing-options",
+          },
+        ],
+      },
+      { type: "heading", level: 3, text: "Timeline" },
+      {
+        type: "paragraph",
+        text: "How soon you need teeth matters too. If a front tooth was just knocked out, a temporary flipper or immediate denture can fill the gap while a long-term option is planned. If you have time, every option is open.",
+      },
+      {
+        type: "table",
+        columns: ["Option", "Typical timeline"],
+        rows: [
+          ["Traditional bridge", "2–3 weeks (2 appointments)"],
+          ["Partial or full denture", "3–6 weeks"],
+          ["Single implant", "3–6 months, including healing"],
+          ["Implant-retained bridge", "4–8 months"],
+          ["Implant-supported denture", "4–8 months"],
+          [
+            "All-on-4 fixed bridge",
+            "4–8 months (temporary teeth are often placed on surgery day)",
+          ],
+        ],
+        caption: "Typical timelines; bone grafting adds several months.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Long Does Each Option Last?",
+      },
+      {
+        type: "image",
+        src: "/images/blog/tooth-replacement-lifespan.webp",
+        alt: "Bar chart of how long tooth replacement options last with good care: dental implant post 20+ years, implant crown 10–20 years, implant-supported denture 15–20+ years, implant-retained bridge 15–20+ years, traditional bridge 7–15 years, partial denture 5–8 years, full denture 5–8 years",
+        caption: "How long each tooth replacement option lasts",
+        width: 1680,
+        height: 1060,
+      },
+      {
+        type: "table",
+        columns: ["Option", "Typical lifespan", "Why"],
+        rows: [
+          [
+            "Single dental implant",
+            "20+ years",
+            "The titanium post fuses with bone; the crown on top may need replacing after 10–20 years",
+          ],
+          [
+            "Traditional bridge",
+            "7–15 years",
+            "Cement can fail, and the anchor teeth can develop decay or other problems",
+          ],
+          [
+            "Partial denture",
+            "5–8 years",
+            "The bone changes shape, clasps wear and teeth shift",
+          ],
+          [
+            "Full denture",
+            "5–8 years",
+            "The bone shrinks, the fit loosens, and it needs relining or replacing",
+          ],
+          [
+            "Implant-supported denture",
+            "15–20+ years",
+            "The implants last decades; the denture itself needs periodic relining or replacing",
+          ],
+          [
+            "Implant-retained bridge",
+            "15–20+ years",
+            "Fixed to implants and durable with good care",
+          ],
+        ],
+        caption:
+          "Lifespan depends on hygiene, checkups and overall health. These are approximate ranges, not guarantees.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Happens If You Don't Replace a Missing Tooth?",
+      },
+      {
+        type: "paragraph",
+        text: "A missing tooth isn't only a cosmetic problem. Your mouth works as a system, and losing one part affects the rest:",
+      },
+      {
+        type: "list",
+        variant: "check",
+        items: [
+          {
+            text: "Drifting: the teeth on either side can tilt into the gap over months or years, creating bite problems.",
+          },
+          {
+            text: "Over-eruption: the tooth opposite the gap can grow into the empty space because nothing meets it.",
+          },
+          {
+            text: "Bone loss: the jawbone under the gap shrinks without a root to stimulate it. That makes a future implant harder and can change the shape of your face over time.",
+          },
+          {
+            text: "Bite changes: shifting teeth can change how your upper and lower teeth meet, which can lead to jaw pain and uneven wear.",
+          },
+          {
+            text: "Eating and speaking: depending on where the gap is, chewing can get less efficient and some words harder to say.",
+          },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "These changes are gradual, but they add up. The longer a gap is left, the more complex and costly the eventual fix tends to be, and that's just as true for a back tooth nobody sees.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Your Southampton Dentist Helps You Decide",
+      },
+      {
+        type: "paragraph",
+        text: "At Hampton Family Dental, a tooth replacement consultation follows a simple sequence:",
+      },
+      {
+        type: "list",
+        variant: "check",
+        items: [
+          {
+            text: "Exam and X-rays. Dr. Keyur Dudhat checks the gap, the surrounding teeth and your bone. For implant candidates, a 3D scan may map the bone precisely.",
+          },
+          {
+            text: "Your priorities. We ask what matters most to you: how it looks, how it chews, how long it lasts, what it costs, or how quickly you need it. There's no wrong answer.",
+          },
+          {
+            text: "Your options. Based on the exam and your priorities, we lay out two or three options with their trade-offs. The goal is the one that fits your mouth and your life, not the most expensive one.",
+          },
+          {
+            text: "Insurance and costs. We verify your benefits before you commit. If the ideal option is out of reach right now, we'll show you a good option that fits your budget.",
+          },
+          {
+            text: "Treatment plan. Once you choose, you get a step-by-step plan with timelines, from any grafting through the final teeth.",
+          },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "It's all part of our restorative dentistry services in Southampton, and we see patients from across the towns we serve in Bucks County: Warminster, Richboro, Newtown, Holland, Feasterville and Huntingdon Valley.",
+        links: [
+          {
+            text: "restorative dentistry services",
+            href: "/restorative-dentistry",
+          },
+          { text: "towns we serve", href: "/areas-we-serve" },
+        ],
+      },
+      {
+        type: "image",
+        src: "/images/blog/tooth-replacement-by-teeth-missing.webp",
+        alt: "Starting-point guide by number of missing teeth: one tooth, single implant or bridge; two to four adjacent teeth, implant-retained bridge; several scattered teeth, partial denture or multiple implants; full arch, full denture or implant-supported denture",
+        caption: "A starting point based on how many teeth are missing",
+        width: 1720,
+        height: 760,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The Short Version",
+      },
+      {
+        type: "paragraph",
+        text: "There are six main ways to replace missing teeth, and the right one depends on how many are gone, where they are, your bone and your budget. Every option on this page, including traditional dentures, is the right answer for someone. If you're in Southampton, Warminster, Richboro or anywhere nearby in Bucks County, the next step is a consultation that matches your situation to the option that fits.",
+      },
+      {
+        type: "cta",
+        heading: "Book a tooth replacement consultation",
+        text: "Call (215) 357-2224 or book online. You'll see your X-rays, hear the options that fit, and get a written estimate before anything starts.",
+      },
+    ],
+    faqs: [
+      {
+        q: "What is the best option for replacing a missing tooth?",
+        a: "There's no single best option; it depends on how many teeth are missing, where they are, your bone and your budget. A single dental implant is often ideal for one missing tooth with healthy bone. A bridge makes sense when the neighboring teeth already need crowns. Dentures are the most affordable way to replace many teeth. The best choice is the one that fits your mouth and your life.",
+      },
+      {
+        q: "How much does it cost to replace a missing tooth?",
+        a: "A single dental implant typically costs $3,000 to $6,000 before insurance. A traditional bridge runs $1,500 to $6,000, and a removable partial denture $1,500 to $3,600. Your cost depends on your exam. For patients without insurance, Hampton Family Dental's adult membership plan is $312 a year and includes 15 percent off most procedures and 10 percent off implants.",
+      },
+      {
+        q: "Can I replace a missing tooth without an implant?",
+        a: "Yes. Bridges, partial dentures and full dentures all replace missing teeth without implant surgery. A bridge is fixed and feels like natural teeth; a partial denture is removable and usually costs less. Each has trade-offs, which is why an exam helps match the right option to your situation.",
+      },
+      {
+        q: "What is the cheapest way to replace a missing tooth?",
+        a: "For a whole arch, a conventional full denture is the lowest-cost option at about $1,000 to $3,000. For several missing teeth, a removable partial denture ($1,500 to $3,600) usually costs less than implants or a long bridge. A temporary flipper costs less still, but it's meant as a short-term fix while a long-term option is planned.",
+      },
+      {
+        q: "How many options are there for replacing missing teeth?",
+        a: "There are six main options: single dental implants, traditional bridges, partial dentures, full dentures, implant-supported dentures and implant-retained bridges. A fixed full-arch bridge such as All-on-4 is a further option when all the teeth in an arch are missing. Each fits a different situation depending on how many teeth are missing, where they are and how much bone you have.",
+      },
+      {
+        q: "Is it OK to leave a missing tooth?",
+        a: "A missing tooth that isn't replaced can let the neighboring teeth drift, let the opposite tooth grow into the gap, cause bone loss in the jaw and change your bite. These changes get harder and more expensive to correct over time. Not every gap needs replacing right away, but an exam can tell you the risks for your situation.",
+      },
+      {
+        q: "Does insurance cover tooth replacement?",
+        a: "Many dental plans cover part of a bridge or denture, often around 50 percent after the deductible. Implant coverage varies widely: some plans pay a portion and others exclude implants entirely. Hampton Family Dental verifies your benefits before treatment so you know your out-of-pocket cost in advance.",
+      },
+      {
+        q: "How long does it take to get a tooth replaced?",
+        a: "It depends on the option. A bridge usually takes two to three weeks over two appointments, and a partial or full denture three to six weeks. A single implant takes three to six months including healing, and implant-supported options four to eight months. A temporary replacement can often fill the gap in the meantime.",
+      },
+    ],
+    extraSchema: [
+      {
+        "@context": "https://schema.org",
+        "@type": "MedicalWebPage",
+        name: "Missing Teeth in Southampton? A Decision Guide to Every Replacement Option",
+        url: "https://www.hamptonfamilydentist.com/blog/tooth-replacement-options",
+        about: [
+          { "@type": "MedicalProcedure", name: "Dental implant" },
+          { "@type": "MedicalProcedure", name: "Dental bridge" },
+          { "@type": "MedicalProcedure", name: "Dentures" },
+          {
+            "@type": "MedicalProcedure",
+            name: "Implant-supported denture",
+            alternateName: "Overdenture",
+          },
+          { "@type": "MedicalProcedure", name: "Implant-retained bridge" },
+        ],
+        mentions: [
+          {
+            "@type": "MedicalCondition",
+            name: "Tooth loss",
+            alternateName: "Missing teeth",
+          },
+          { "@type": "MedicalCondition", name: "Alveolar bone loss" },
+        ],
+        lastReviewed: "2026-12-25",
+        reviewedBy: {
+          "@type": "Person",
+          name: "Dr. Keyur Dudhat, DMD",
+          jobTitle: "Dentist",
+          medicalSpecialty: "Dentistry",
+          worksFor: "Hampton Family Dental",
+        },
+        publisher: { "@type": "Organization", name: "Hampton Family Dental" },
+      },
+      {
+        ...dentistSchema,
+        medicalSpecialty: "Dentistry",
+        availableService: [
+          { "@type": "MedicalProcedure", name: "Dental implants" },
+          { "@type": "MedicalProcedure", name: "Dental bridges" },
+          { "@type": "MedicalProcedure", name: "Dentures" },
+          { "@type": "MedicalProcedure", name: "All-on-4 dental implants" },
+        ],
+      },
+    ],
+  },
 ];
 
 /** Parses either a plain date or a full ISO timestamp with offset. */
