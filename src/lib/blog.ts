@@ -10272,7 +10272,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Everyone compares the sticker price. Here's what a bridge and an implant actually cost over 10 and 20 years — plus the bone-loss fact most articles skip, and when a bridge is honestly the better call.",
     category: "Restorative Dentistry",
-    publishedAt: "2026-12-10T00:00:00-05:00",
+    publishedAt: "2026-12-08T00:00:00-05:00",
     readTime: "12 min read",
     reviewedBy: "Dr. Keyur Dudhat, DMD",
     lastReviewedLabel: "Last reviewed December 2026",
@@ -10786,7 +10786,7 @@ export const blogPosts: BlogPost[] = [
           },
           { "@type": "MedicalCondition", name: "Alveolar bone resorption" },
         ],
-        lastReviewed: "2026-12-10",
+        lastReviewed: "2026-12-08",
         reviewedBy: {
           "@type": "Person",
           name: "Dr. Keyur Dudhat, DMD",
@@ -10817,7 +10817,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Missing three teeth in a row doesn't always mean three implants. Here's how two implants carry a three-tooth bridge, what it costs, and the one trade-off worth knowing.",
     category: "Restorative Dentistry",
-    publishedAt: "2026-12-17T00:00:00-05:00",
+    publishedAt: "2026-12-14T00:00:00-05:00",
     readTime: "13 min read",
     reviewedBy: "Dr. Keyur Dudhat, DMD",
     lastReviewedLabel: "Last reviewed December 2026",
@@ -11310,7 +11310,7 @@ export const blogPosts: BlogPost[] = [
           },
           { "@type": "MedicalCondition", name: "Alveolar bone resorption" },
         ],
-        lastReviewed: "2026-12-17",
+        lastReviewed: "2026-12-14",
         reviewedBy: {
           "@type": "Person",
           name: "Dr. Keyur Dudhat, DMD",
@@ -11326,6 +11326,582 @@ export const blogPosts: BlogPost[] = [
         availableService: [
           { "@type": "MedicalProcedure", name: "Dental implants" },
           { "@type": "MedicalProcedure", name: "Dental bridges" },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "front-tooth-root-canal",
+    title: "Root Canal on a Front Tooth: What's Different and What It Costs",
+    metaTitle: "Root Canal on a Front Tooth: What's Different & Cost",
+    metaDescription:
+      "A front tooth root canal is simpler than a molar: one canal, one visit, often no crown. What it costs, why teeth darken, and internal bleaching. Southampton PA.",
+    excerpt:
+      "Told you need a root canal on a front tooth? Here's why it's simpler than a molar, whether you'll need a crown, what to do if the tooth darkens, and what the whole bill looks like.",
+    category: "Restorative Dentistry",
+    publishedAt: "2026-12-21T00:00:00-05:00",
+    readTime: "11 min read",
+    reviewedBy: "Dr. Jeffrey Brenner, DMD",
+    lastReviewedLabel: "Last reviewed December 2026",
+    hero: {
+      src: "/images/blog/front-tooth-root-canal.webp",
+      alt: "Cross-section illustration of a root canal file inside a front tooth — front tooth root canal guide from Hampton Family Dental in Southampton PA",
+      width: 1536,
+      height: 1024,
+    },
+    answerBox: {
+      text: "A front tooth root canal is simpler than a molar root canal: one canal instead of three or four, usually 45 to 60 minutes in one visit, and often no crown afterward. The root canal typically costs $700 to $1,100 before insurance. With a composite filling the total is about $850 to $1,550; with a veneer or crown, about $1,500 to $3,600.",
+    },
+    keyTakeaways: [
+      {
+        text: "Front teeth usually have one canal; molars have three or four. That's why a front tooth root canal is shorter (45–60 minutes), simpler, and costs less ($700–$1,100 before insurance).",
+      },
+      {
+        text: "Many front teeth don't need a crown after a root canal. If most of the tooth is intact, a composite filling is often enough, and the total bill is about $850–$1,550 instead of $1,500–$3,600.",
+      },
+      {
+        text: "A treated front tooth can darken, but it doesn't always. If it does, internal bleaching can lighten it from the inside, usually for $250–$500 and without a crown.",
+      },
+      {
+        text: "The access hole is made on the back of the tooth, so nobody can see from the front that it was treated.",
+      },
+      {
+        text: "Root canal treatment succeeds about 95% of the time, according to the American Association of Endodontists. Front teeth, with one straight canal, are among the most predictable to treat.",
+      },
+    ],
+    sections: [
+      {
+        type: "callout",
+        variant: "danger",
+        heading: "When to get urgent care",
+        text: "If you have facial swelling that affects your breathing or swallowing, a fever with dental pain, or bleeding you can't stop, call 911 or go to the emergency room. If a front tooth has been knocked loose or broken, or is causing severe pain, call Hampton Family Dental at (215) 357-2224. We keep time open each day for urgent cases.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Is a Front Tooth Root Canal Different?",
+      },
+      {
+        type: "paragraph",
+        text: "A front tooth root canal is the same procedure as a molar root canal: the infected or damaged nerve is removed, the canal is cleaned and shaped, and the space is sealed. The difference is the anatomy. According to the American Association of Endodontists (AAE), front teeth (incisors and canines) usually have a single canal, while molars have three or four. Here is what that means for root canal treatment at Hampton Family Dental and anywhere else.",
+        links: [
+          {
+            text: "American Association of Endodontists (AAE)",
+            href: "https://www.aae.org/",
+            external: true,
+          },
+          {
+            text: "root canal treatment at Hampton Family Dental",
+            href: "/restorative-dentistry/root-canal",
+          },
+        ],
+      },
+      {
+        type: "table",
+        columns: ["", "Front tooth", "Back tooth (molar)"],
+        rows: [
+          ["Canals", "1 (occasionally 2)", "3–4"],
+          [
+            "Typical time",
+            "45–60 minutes",
+            "90 minutes or more, sometimes 2 visits",
+          ],
+          ["Root canal cost before insurance", "$700–$1,100", "$1,000–$1,800"],
+          [
+            "Crown needed?",
+            "Often not; a composite filling may be enough",
+            "Almost always",
+          ],
+          [
+            "Darkening risk",
+            "Matters more (the tooth shows when you smile)",
+            "Same chemistry, but nobody sees it",
+          ],
+          ["Cosmetic stakes", "Very high", "Low"],
+        ],
+        caption: "Front tooth vs back tooth root canal",
+      },
+      {
+        type: "paragraph",
+        text: "In short: clinically simpler, cosmetically more important. That trade-off is why this search feels stressful. The rest of this page answers the two worries behind it: will the tooth change color, and will it need a crown?",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why Do Front Teeth Sometimes Darken After a Root Canal?",
+      },
+      {
+        type: "paragraph",
+        text: "When the nerve inside a tooth dies or is removed, blood breakdown products can stay behind in the dentin, the layer just under the enamel. Over time these products, mainly iron compounds, stain the tooth from the inside out. The result is a gray or brownish tint that whitening from the outside can't reach.",
+      },
+      {
+        type: "paragraph",
+        text: "Back teeth go through the same chemistry. The difference is that nobody looks at your molars when you smile.",
+      },
+      {
+        type: "paragraph",
+        text: "How likely is it? Cleaning the pulp chamber thoroughly during the root canal lowers the risk a lot, but darkening is still possible. It's more likely if the tooth had been dead for a while before treatment, or if the problem started with an injury that caused bleeding inside the tooth. No dentist can promise it won't happen.",
+      },
+      {
+        type: "paragraph",
+        text: "If it does happen, internal bleaching (explained below) is usually the first fix to try. It works from the inside, which is exactly where the stain is.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Does a Front Tooth Root Canal Always Need a Crown?",
+      },
+      {
+        type: "paragraph",
+        text: "No, and this is the biggest difference between front and back teeth. ADA MouthHealthy and AAE guidance both say the need for a crown depends on how much tooth is left and where the tooth sits in the mouth.",
+        links: [
+          {
+            text: "ADA MouthHealthy",
+            href: "https://www.mouthhealthy.org/all-topics-a-z/root-canals",
+            external: true,
+          },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Back teeth almost always need a crown. They take heavy chewing force, their access hole is on the biting surface, and a tooth that has had a root canal is more brittle. Without a crown, a molar often cracks.",
+      },
+      {
+        type: "paragraph",
+        text: "Front teeth are different. They cut and tear food rather than grind it, so they take far less force. The access hole is made on the back (tongue side), so the front surface stays intact. If most of the tooth is still there, a tooth-colored composite filling over the access hole is often all it needs.",
+      },
+      {
+        type: "paragraph",
+        text: "A crown or veneer is the safer choice for a front tooth when:",
+      },
+      {
+        type: "list",
+        variant: "check",
+        items: [
+          {
+            text: "A lot of the tooth has already been lost to a large old filling, deep decay or a break",
+          },
+          {
+            text: "The tooth is at risk of fracture from an injury or a crack line",
+          },
+          {
+            text: "The tooth has darkened and internal bleaching didn't fix it",
+          },
+          {
+            text: "Past dental work has weakened what's left of the tooth",
+          },
+        ],
+      },
+      {
+        type: "image",
+        src: "/images/blog/front-tooth-restoration-options.webp",
+        alt: "Spectrum showing which restoration suits a front tooth after a root canal: composite filling when the tooth is strong, internal bleaching plus veneer or bonding for moderate loss or discoloration, porcelain veneer or crown for significant loss or fracture risk, and an all-ceramic crown for extensive damage",
+        caption: "How much healthy tooth is left decides the restoration",
+        width: 1680,
+        height: 700,
+      },
+      {
+        type: "paragraph",
+        text: "If your dentist recommends a crown on a front tooth after a root canal, it's fair to ask why, and whether a composite filling or veneer would work instead. If a lot of the tooth is gone, the crown is the right answer. If the tooth is mostly intact, the question is worth asking. You can read more about dental crowns and about what dental crowns cost.",
+        links: [
+          {
+            text: "dental crowns",
+            href: "/restorative-dentistry/dental-crowns",
+          },
+          { text: "what dental crowns cost", href: "/blog/dental-crown-cost" },
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Is Internal Bleaching?",
+      },
+      {
+        type: "paragraph",
+        text: "Internal bleaching is whitening done from inside a tooth that has had a root canal. It works because the stain is inside the tooth, behind the enamel, where whitening strips and gels can't reach. It's sometimes called the walking bleach technique.",
+      },
+      { type: "paragraph", text: "How it works:" },
+      {
+        type: "list",
+        variant: "plus",
+        items: [
+          {
+            text: "The dentist reopens the access hole on the back of the tooth, the same opening used for the root canal.",
+          },
+          {
+            text: "A bleaching agent, usually sodium perborate mixed with hydrogen peroxide, is placed inside the pulp chamber.",
+          },
+          {
+            text: "The tooth is sealed with a temporary filling, and the agent works for one to two weeks.",
+          },
+          {
+            text: "At a follow-up visit the agent is removed. If the tooth hasn't lightened enough, the step is repeated.",
+          },
+          {
+            text: "Once the color is right, a permanent composite filling seals the access hole.",
+          },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Cost: usually $250 to $500 per tooth, depending on how many rounds it takes. That's a fraction of a crown, and it keeps all of your natural tooth.",
+      },
+      {
+        type: "paragraph",
+        text: "Internal bleaching is only possible on a tooth that has already had a root canal, because the nerve has to be gone before anything can be placed inside. It's not the same as regular teeth whitening, which works on the outside of the tooth.",
+        links: [
+          {
+            text: "teeth whitening",
+            href: "/cosmetic-dentistry/teeth-whitening",
+          },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "It doesn't work every time. Older or very dark stains may not respond fully. If bleaching doesn't get the result you want, a veneer or crown is the next step.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Much Does a Front Tooth Root Canal Cost?",
+      },
+      { type: "heading", level: 3, text: "Root Canal Only" },
+      {
+        type: "paragraph",
+        text: "A front tooth root canal typically costs $700 to $1,100 before insurance. That's less than a molar ($1,000 to $1,800) because there's one canal to treat instead of three or four. For prices by tooth type and what drives them, see our full guide to root canal costs.",
+        links: [
+          {
+            text: "our full guide to root canal costs",
+            href: "/blog/root-canal-cost",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Root Canal + Restoration (the Real Bill)",
+      },
+      {
+        type: "paragraph",
+        text: "The root canal is only part of the bill. The restoration that follows completes it, and for a front tooth there are four common paths. Our restorative dentistry services cover all of them.",
+        links: [
+          {
+            text: "restorative dentistry services",
+            href: "/restorative-dentistry",
+          },
+        ],
+      },
+      {
+        type: "table",
+        columns: ["Path", "Combined cost before insurance", "When it applies"],
+        rows: [
+          [
+            "Root canal + composite filling",
+            "$850–$1,550",
+            "Tooth mostly intact, no darkening, no fracture risk",
+          ],
+          [
+            "Root canal + internal bleaching",
+            "$950–$1,600",
+            "Tooth has darkened but is structurally sound",
+          ],
+          [
+            "Root canal + porcelain veneer",
+            "$1,600–$3,600",
+            "Moderate loss of tooth structure, or you want a cosmetic improvement",
+          ],
+          [
+            "Root canal + all-ceramic crown",
+            "$1,500–$3,600",
+            "A lot of tooth lost, fracture risk, or extensive past dental work",
+          ],
+        ],
+        caption:
+          "Typical 2026 fee ranges. Your exact cost depends on your exam.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/front-tooth-root-canal-cost-chart.webp",
+        alt: "Bar chart of front tooth root canal costs with restoration before insurance: root canal only $700–$1,100, plus composite filling $850–$1,550, plus internal bleaching $950–$1,600, plus porcelain veneer $1,600–$3,600, plus all-ceramic crown $1,500–$3,600",
+        caption: "Front tooth root canal: the real bill",
+        width: 1680,
+        height: 900,
+      },
+      {
+        type: "paragraph",
+        text: "Insurance: most dental plans cover root canals, often at 50% to 80%, but coverage for the restoration can differ. We'll verify your benefits before treatment so you know your out-of-pocket cost in advance.",
+        links: [
+          {
+            text: "We'll verify your benefits",
+            href: "/patient-information/insurance-and-payment",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Does a Front Tooth Root Canal Feel Like?",
+      },
+      {
+        type: "paragraph",
+        text: "The tooth is numbed with local anesthetic, and most patients feel pressure rather than pain. Cleveland Clinic notes that for most people it feels much like getting a filling.",
+        links: [
+          {
+            text: "Cleveland Clinic",
+            href: "https://my.clevelandclinic.org/health/treatments/21759-root-canal",
+            external: true,
+          },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Front teeth are often easier than molars for two reasons. The single canal is shorter and straighter, so it's quicker to clean, and front teeth are usually easier to numb. You can see our root canal process step by step on our service page.",
+        links: [
+          {
+            text: "our root canal process",
+            href: "/restorative-dentistry/root-canal",
+          },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Afterward, mild soreness for a few days is normal, and over-the-counter pain relievers such as ibuprofen or acetaminophen handle it for most people. If the pain is getting worse rather than better after 48 hours, call us.",
+      },
+      {
+        type: "cta",
+        heading: "Worried about a front tooth?",
+        text: "Book an assessment. We'll take an X-ray, tell you whether the nerve is involved, and show you which restoration fits before any work begins.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Long Does a Front Tooth Root Canal Take?",
+      },
+      {
+        type: "paragraph",
+        text: "A front tooth root canal usually takes 45 to 60 minutes in a single visit. The composite filling over the access hole is usually placed at the same appointment, so you leave with the tooth sealed.",
+      },
+      {
+        type: "paragraph",
+        text: "If you need a crown or veneer, that's a second appointment, usually two to three weeks later, once the tooth has settled and the lab has made the restoration. A temporary filling protects the tooth in between.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Signs You Might Need a Root Canal on a Front Tooth",
+      },
+      {
+        type: "paragraph",
+        text: "These symptoms in a front tooth are reasons to call, not a diagnosis. Only an exam and an X-ray can show whether the nerve is involved.",
+      },
+      {
+        type: "list",
+        variant: "check",
+        items: [
+          {
+            text: "Pain that doesn't go away, especially pain that wakes you at night",
+          },
+          {
+            text: "Sensitivity to hot or cold that lingers after the drink or food is gone (a quick twinge that fades in seconds is usually something else)",
+          },
+          {
+            text: "A front tooth that has turned gray, brown or darker than its neighbors",
+          },
+          { text: "Swelling or a pimple-like bump on the gum above the tooth" },
+          { text: "A front tooth loosened or cracked by an injury" },
+          { text: "Pain when you tap the tooth or bite down" },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "If any of these sound familiar, an assessment is the right next step. If the pain is worse at night, our guide to the causes of toothache and tooth pain explains what might be behind it and when to call.",
+        links: [
+          {
+            text: "causes of toothache and tooth pain",
+            href: "/blog/toothache-tooth-pain-at-night",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Can a Front Tooth Root Canal Fail?",
+      },
+      {
+        type: "paragraph",
+        text: "It can, but it's uncommon. Root canal treatment succeeds about 95% of the time, according to the AAE, and front teeth, with one straight canal, are among the most predictable to treat.",
+        links: [
+          { text: "the AAE", href: "https://www.aae.org/", external: true },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "When a root canal does fail, it's usually because:",
+      },
+      {
+        type: "list",
+        variant: "plus",
+        items: [
+          {
+            text: "An extra canal was missed (rare in front teeth, more common in molars)",
+          },
+          {
+            text: "The seal over the access hole leaked and let bacteria back in",
+          },
+          { text: "The tooth broke after treatment" },
+          { text: "An infection at the root tip didn't clear up" },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "If it fails, the options are retreatment (redoing the root canal), an apicoectomy (a minor surgery that removes the tip of the root and seals it from below), or removing the tooth and replacing it with an implant or bridge. Retreatment is the most common first step.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Your Southampton Dentist Handles a Front Tooth",
+      },
+      {
+        type: "paragraph",
+        text: "Dr. Jeffrey Brenner, DMD has more than 30 years of experience and treats front teeth with root canals regularly. Here's the usual sequence at our Southampton office:",
+        links: [
+          {
+            text: "Dr. Jeffrey Brenner, DMD",
+            href: "/about/dr-jeffrey-brenner",
+          },
+        ],
+      },
+      {
+        type: "list",
+        variant: "check",
+        items: [
+          {
+            text: "Assessment. An exam and X-ray show whether the nerve is involved and how much healthy tooth remains. We see urgent cases the same day whenever we can.",
+          },
+          {
+            text: "Root canal. The tooth is numbed, opened from behind, and the canal is cleaned and sealed. It takes 45 to 60 minutes.",
+          },
+          {
+            text: "Restoration decision. A composite filling if the tooth is mostly intact, or a plan for a veneer or crown if it isn't. We talk it through with you before anything is placed.",
+          },
+          {
+            text: "Color check. If the tooth darkens over the following weeks, internal bleaching is usually the next option to discuss.",
+          },
+          {
+            text: "Follow-up. A check at a later visit confirms the tooth has settled and the seal is holding.",
+          },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "You can read more about root canal options in Southampton on our service page.",
+        links: [
+          {
+            text: "root canal options in Southampton",
+            href: "/restorative-dentistry/root-canal",
+          },
+        ],
+      },
+      {
+        type: "image",
+        src: "/images/blog/front-tooth-root-canal-path.webp",
+        alt: "Infographic of the path from toothache to a restored front tooth: toothache or injury, exam and X-ray, root canal in 45–60 minutes, access hole sealed the same visit, then if the tooth looks right monitor it, if it has darkened try internal bleaching ($250–$500), and if it still isn't right a veneer or crown ($800–$2,500)",
+        caption: "Root canal on a front tooth: your path from pain to normal",
+        width: 1999,
+        height: 1116,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The Short Version",
+      },
+      {
+        type: "paragraph",
+        text: "A front tooth root canal is simpler, faster and usually cheaper than a molar, and many front teeth don't need a crown afterward. Two things generic advice leaves out: the tooth may darken (internal bleaching can often fix that for $250 to $500), and the real bill is the root canal plus the restoration, which is often $850 to $1,550 when no crown is needed. Hampton Family Dental is on Second Street Pike in Southampton, PA, and we see urgent front-tooth problems the same day whenever we can.",
+      },
+      {
+        type: "cta",
+        heading: "Book a front tooth assessment",
+        text: "Call (215) 357-2224 or book online. You'll see your X-ray and get a written estimate for each option before treatment starts.",
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a root canal on a front tooth cost?",
+        a: "A front tooth root canal typically costs $700 to $1,100 before insurance for the root canal alone. The full bill includes the restoration afterward: about $850 to $1,550 with a composite filling, or $1,500 to $3,600 if a veneer or crown is needed. Front teeth cost less than molars because they have one canal instead of three or four.",
+      },
+      {
+        q: "Does a front tooth need a crown after a root canal?",
+        a: "Not always, and this is the main way front teeth differ from back teeth. If a front tooth still has most of its structure after the root canal, a composite filling over the access hole is often enough. A crown or veneer is recommended when a lot of the tooth has been lost, the tooth is at risk of fracture, or past dental work has weakened it. Your dentist decides based on what remains.",
+      },
+      {
+        q: "Will my front tooth turn dark after a root canal?",
+        a: "It may. Darkening happens when blood breakdown products left inside the tooth stain the dentin from within. It isn't certain, and thoroughly cleaning the pulp chamber during treatment lowers the risk. If the tooth does darken, internal bleaching can often restore the color without a crown.",
+      },
+      {
+        q: "Is a root canal on a front tooth painful?",
+        a: "The tooth is numbed with local anesthetic, and most patients feel pressure rather than pain. Front teeth are often easier than molars because they have a single, straighter canal that is quicker to clean. Soreness afterward usually lasts a few days and responds to over-the-counter pain relievers.",
+      },
+      {
+        q: "How long does a front tooth root canal take?",
+        a: "A front tooth root canal usually takes 45 to 60 minutes in a single visit. A molar root canal can take 90 minutes or more and sometimes needs two appointments, because molars have three or four canals instead of one.",
+      },
+      {
+        q: "Can a darkened front tooth be whitened after a root canal?",
+        a: "Yes, with a procedure called internal bleaching. The dentist opens the back of the tooth, places a bleaching agent inside the pulp chamber and seals it. The tooth lightens from within over one to two weeks, and the process can be repeated if needed. It usually costs $250 to $500 per tooth and is only possible on a tooth that has already had a root canal.",
+      },
+      {
+        q: "What happens if a front tooth root canal fails?",
+        a: "Root canal treatment succeeds about 95 percent of the time, according to the American Association of Endodontists. If a front tooth root canal does fail, the usual options are retreatment (redoing the root canal), an apicoectomy (a minor surgery to remove the tip of the root), or removing the tooth and replacing it with an implant or bridge. Failure usually shows up as lasting pain or an infection that returns on an X-ray.",
+      },
+      {
+        q: "Can you see the access hole after a front tooth root canal?",
+        a: "No. The access hole is made on the back (tongue side) of the tooth, not the front. After the root canal it is filled with tooth-colored composite and polished smooth, so from the front the tooth looks normal. Molars are different: their access hole is on the biting surface, where it takes more force.",
+      },
+    ],
+    extraSchema: [
+      {
+        "@context": "https://schema.org",
+        "@type": "MedicalWebPage",
+        name: "Root Canal on a Front Tooth: What's Different and What It Costs",
+        url: "https://www.hamptonfamilydentist.com/blog/front-tooth-root-canal",
+        about: [
+          {
+            "@type": "MedicalProcedure",
+            name: "Root canal on a front tooth",
+            alternateName: "Anterior root canal treatment",
+            procedureType: "https://schema.org/TherapeuticProcedure",
+          },
+          {
+            "@type": "MedicalTherapy",
+            name: "Internal bleaching",
+            alternateName: "Walking bleach technique",
+          },
+        ],
+        mentions: [
+          { "@type": "MedicalCondition", name: "Pulpitis" },
+          {
+            "@type": "MedicalCondition",
+            name: "Tooth discoloration after root canal",
+          },
+        ],
+        lastReviewed: "2026-12-21",
+        reviewedBy: {
+          "@type": "Person",
+          name: "Dr. Jeffrey Brenner, DMD",
+          jobTitle: "Dentist",
+          medicalSpecialty: "Dentistry",
+          worksFor: "Hampton Family Dental",
+        },
+        publisher: { "@type": "Organization", name: "Hampton Family Dental" },
+      },
+      {
+        ...dentistSchema,
+        medicalSpecialty: "Dentistry",
+        availableService: [
+          { "@type": "MedicalProcedure", name: "Root canal treatment" },
+          { "@type": "MedicalProcedure", name: "Dental crowns" },
+          { "@type": "MedicalProcedure", name: "Composite bonding" },
         ],
       },
     ],
