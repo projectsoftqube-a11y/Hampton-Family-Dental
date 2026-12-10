@@ -40,6 +40,14 @@ export const metadata: Metadata = {
     follow: true,
     "max-image-preview": "large" as const,
   },
+  // Google Business Profile ownership check (Add an HTML tag method). Must stay
+  // in the homepage <head> for the profile to remain verified.
+  verification: {
+    other: {
+      "business-profile-verification":
+        "4R3It_JFou4Q3okzzCOorFRLjSYJXLCtZVAeAlOe8gA",
+    },
+  },
   openGraph: {
     title: "Family Dentist in Southampton, PA | Hampton Family Dental",
     description:
