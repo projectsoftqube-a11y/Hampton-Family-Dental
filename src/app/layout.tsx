@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   verification: {
     other: {
       "business-profile-verification":
-        "miSE01RDrWH_BNmEKwpl5UY7OWaN8BGEBB32fiOgFbk",
+        "J8LhcG_-efNaZRsevpl64ov-utgb47O3wimDHb0Gr-I",
     },
   },
   openGraph: {
