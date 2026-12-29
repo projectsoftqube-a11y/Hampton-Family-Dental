@@ -40,6 +40,14 @@ export const metadata: Metadata = {
     follow: true,
     "max-image-preview": "large" as const,
   },
+  // ChatGPT business profile ownership check (Add an HTML tag method). Must
+  // stay in the homepage <head> for the profile to remain verified.
+  verification: {
+    other: {
+      "business-profile-verification":
+        "ZrcAL6dhhcmY0Slz8IHT59VH4g0mgSwhiv7HiIb7pIA",
+    },
+  },
   openGraph: {
     title: "Family Dentist in Southampton, PA | Hampton Family Dental",
     description:
